@@ -5,6 +5,9 @@
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)
 ![React](https://img.shields.io/badge/React-18-61DAFB.svg)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF.svg)
+[![Live Demo: Vercel](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel)](https://civicresolve-virid.vercel.app)
+
+> **Live Deployment (Vercel):** [https://civicresolve-virid.vercel.app](https://civicresolve-virid.vercel.app) · [API Health Check](https://civicresolve-virid.vercel.app/api/health)
 
 A full-stack MERN application (internally scaffolded as `civicai`) for citizens to report civic problems—potholes, garbage, broken streetlights, drainage, water leakage, sanitation, and more—via photo + AI classification, track them through a controlled state-machine workflow, and enable Officers, Field Workers, and Central Administrators to manage resolution end-to-end.
 
